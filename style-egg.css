@@ -1,0 +1,42 @@
+body {
+  overflow: hidden;
+}
+.egg {
+  position: absolute;
+  top: -57px;
+  width: 40px;
+  z-index: 2;
+}
+.basket {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;
+  width: 80px;
+}
+p {
+  position: absolute;
+  right: 0;
+  top: 0;
+  border: 2px solid rgb(96, 96, 148);
+  margin: 5px;
+  padding: 5px;
+  border-radius: 5px;
+  text-align: center;
+}
+.broken {
+  position: absolute;
+  width: 120px;
+  bottom: 0;
+  z-index: -1;
+  display: none;
+}
+button {
+  background-color: aquamarine;
+  border-radius: 4px;
+  padding: 8px 15px;
+  margin: 5px;
+  display: block;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
